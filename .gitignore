@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Package manager caches and logs
+.npm/
+.yarn/
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build and coverage output
+dist/
+build/
+coverage/
+
+# Runtime data
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Docker and local data
+data/
+docker-data/
+redis-data/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
